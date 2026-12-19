@@ -1,0 +1,45 @@
+
+# Python virtual environments & caches
+**/venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Python virtual environments & caches
+**/venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+**/venv/
+.DS_Store
+
+# Model weights, datasets & token dumps
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.npy
+*.npz
+*.parquet
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+**/venv/
+.DS_Store
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.npy
+*.npz
+*.parquet
